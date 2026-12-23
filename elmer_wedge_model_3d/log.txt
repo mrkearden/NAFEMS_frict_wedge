@@ -1,0 +1,1220 @@
+ELMER SOLVER (v 26.2) STARTED AT: 2026/12/23 05:39:36
+ParCommInit: Initialize #PEs: 1
+MAIN: 
+MAIN: =============================================================
+MAIN: ElmerSolver finite element software, Welcome!
+MAIN: This program is free software licensed under (L)GPL
+MAIN: Copyright April 1st 1995 -> , CSC - IT Center for Science Ltd.
+MAIN: Repository https://www.github.org/elmerCSC/elmerfem
+MAIN: Homepage https://www.elmerfem.org/,  Email elmeradm@csc.fi
+MAIN: Version: 26.2-devel (Rev: 2c7392ff5, Compiled: 2026-12-23)
+MAIN:  Running one task without MPI parallelization.
+MAIN:  Running with just one thread per task.
+MAIN:  MUMPS library linked in.
+MAIN:  Lua interpreter linked in.
+MAIN:  Zoltan library linked in.
+MAIN: =============================================================
+MAIN: 
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Reading Model: case.sif
+LoadInputFile: Scanning input file: case.sif
+LoadInputFile: Scanning only size info
+LoadInputFile: First time visiting
+LoadInputFile: Reading base load of sif file
+LoadInputFile: Loading input file: case.sif
+LoadInputFile: Reading base load of sif file
+CheckKeyword:  Unlisted keyword: [number of contact pairs] in section: [solver 1]
+CheckKeyword:  Unlisted keyword: [slave boundary 1] in section: [solver 1]
+CheckKeyword:  Unlisted keyword: [master boundary 1] in section: [solver 1]
+CheckKeyword:  Unlisted keyword: [penalty stiffness 1] in section: [solver 1]
+CheckKeyword:  Unlisted keyword: [flip master normal 1] in section: [solver 1]
+CheckKeyword:  Unlisted keyword: [minimum active set] in section: [solver 1]
+CheckKeyword:  Unlisted keyword: [friction coefficient 1] in section: [solver 1]
+CheckKeyword:  Unlisted keyword: [tangential penalty stiffness 1] in section: [solver 1]
+LoadInputFile: Number of BCs: 4
+LoadInputFile: Number of Body Forces: 1
+LoadInputFile: Number of Initial Conditions: 0
+LoadInputFile: Number of Materials: 1
+LoadInputFile: Number of Equations: 1
+LoadInputFile: Number of Solvers: 2
+LoadInputFile: Number of Bodies: 2
+ElmerMeshReader: Base mesh name: ./mesh
+PrepareMesh: Preparing mesh for the future
+LoadMesh: Elapsed REAL time:     0.0009 (s)
+MAIN: -------------------------------------
+AddVtuOutputSolverHack: Adding ResultOutputSolver to write VTU output in file: wedges
+OptimizeBandwidth: Initial bandwidth for linear elasticity: 261
+OptimizeBandwidth: Optimized bandwidth for linear elasticity: 31
+MAIN: Number of timesteps to be saved: 20
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 1/20:   5.000E-02
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -3.300E+04
+WARNING:: CRS_AddToMatrixElement: Row: 400 Col: 1384
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 10 nodes sticking, 0 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.985E-09
+NTSContactSolver3D: Matrix structure grew from 62388 to 64008 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.27527078E-05  2.0000000     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -1.171E+00
+WARNING:: CRS_AddToMatrixElement: Row: 379 Col: 1369
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 30 nodes sticking, 0 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.793E-07
+NTSContactSolver3D: Matrix structure grew from 64008 to 64098 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.36619917E-05 0.28350010     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 30 nodes sticking, 0 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.792E-07
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.45723387E-05 0.22111015     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 30 nodes sticking, 0 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.792E-07
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.54832076E-05 0.18116746     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 30 nodes sticking, 0 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.792E-07
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.63943640E-05 0.15342469     ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+OptimizeBandwidth: Initial bandwidth for linear elasticity: 261
+OptimizeBandwidth: Optimized bandwidth for linear elasticity: 31
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving with prefix: wedges
+CreateListForSaving: Field Variables for Saving
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+VtuOutputSolver: Saving results in VTK XML format with prefix: wedges
+VtuOutputSolver: Saving number of partitions: 1
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 2/20:   1.000E-01
+MAIN: Estimated time left:  1.1 seconds
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.792E-07
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.54252726E-01  1.9995286     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.134E-06
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.46318658E-01 0.15777983     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.043E-06
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.46292532E-01 0.56420251E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.050E-06
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.46297890E-01 0.11572888E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.050E-06
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.46297987E-01 0.20983032E-05 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 3/20:   1.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.050E-06
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.77633050E-01 0.50568548     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.093E+02
+WARNING:: CRS_AddToMatrixElement: Row: 364 Col: 1360
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.603E-06
+NTSContactSolver3D: Matrix structure grew from 64098 to 64458 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.69520206E-01 0.11026388     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.592E-06
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.69442348E-01 0.11205543E-02 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.577E-06
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.69446956E-01 0.66355184E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.577E-06
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.69446847E-01 0.15710184E-05 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 4/20:   2.000E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 19 nodes sticking, 11 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.577E-06
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.69448451E-01 0.23092651E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.205E-06
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.93037144E-01 0.29034811     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -6.810E-06
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.71656349E-01 0.25964347     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -9.154E-05
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.45660727      1.4574198     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -6.870E+04
+WARNING:: CRS_AddToMatrixElement: Row: 418 Col: 1381
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.713E-05
+NTSContactSolver3D: Matrix structure grew from 64458 to 65268 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.23568846     0.63822091     ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 5/20:   2.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -1.847E+03
+WARNING:: CRS_AddToMatrixElement: Row: 382 Col: 1384
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -6.659E-06
+NTSContactSolver3D: Matrix structure grew from 65268 to 65646 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.12293083     0.62884306     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 2 nodes sticking, 19 sliding.
+NTSContactSolver3D: Pair 1: 21 of 56 slave nodes in contact (21 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.867E-04
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.12306053     0.10545072E-02 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 7 sliding.
+NTSContactSolver3D: Pair 1: 8 of 56 slave nodes in contact (21 project onto master, 0 forced by Minimum Active Set); min signed gap =  -3.893E-04
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.12321206     0.12305631E-02 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 4 of 56 slave nodes in contact (21 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.355E-04
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.12320780     0.34553115E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 2 sliding.
+NTSContactSolver3D: Pair 1: 3 of 56 slave nodes in contact (21 project onto master, 0 forced by Minimum Active Set); min signed gap =  -7.360E-05
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.12318770     0.16318867E-03 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 6/20:   3.000E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 3 of 56 slave nodes in contact (21 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.591E-05
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.19892825     0.47026884     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.040E+04
+WARNING:: CRS_AddToMatrixElement: Row: 289 Col: 1084
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 6 sliding.
+NTSContactSolver3D: Pair 1: 7 of 56 slave nodes in contact (23 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.638E-04
+NTSContactSolver3D: Matrix structure grew from 65646 to 65679 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.19889820     0.15106195E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 4 of 56 slave nodes in contact (23 project onto master, 0 forced by Minimum Active Set); min signed gap =  -9.679E-05
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.19889291     0.26608991E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 2 sliding.
+NTSContactSolver3D: Pair 1: 2 of 56 slave nodes in contact (23 project onto master, 0 forced by Minimum Active Set); min signed gap =  -7.076E-05
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.19793476     0.48290232E-02 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -1.921E+04
+WARNING:: CRS_AddToMatrixElement: Row: 343 Col: 1324
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 3 nodes sticking, 8 sliding.
+NTSContactSolver3D: Pair 1: 11 of 56 slave nodes in contact (29 project onto master, 0 forced by Minimum Active Set); min signed gap =  -3.203E-04
+NTSContactSolver3D: Matrix structure grew from 65679 to 65715 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.19790008     0.17521672E-03 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 7/20:   3.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 8 sliding.
+NTSContactSolver3D: Pair 1: 8 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.032E-04
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.27809066     0.33694175     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.015E+04
+WARNING:: CRS_AddToMatrixElement: Row: 325 Col: 1282
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 2 nodes sticking, 12 sliding.
+NTSContactSolver3D: Pair 1: 14 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -7.691E-05
+NTSContactSolver3D: Matrix structure grew from 65715 to 65982 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.27805807     0.11719476E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.003E+04
+WARNING:: CRS_AddToMatrixElement: Row: 379 Col: 1372
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.445E-05
+NTSContactSolver3D: Matrix structure grew from 65982 to 66021 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.20202835     0.31673350     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 7 nodes sticking, 11 sliding.
+NTSContactSolver3D: Pair 1: 18 of 56 slave nodes in contact (18 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.056E-03
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.20197668     0.25574799E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 3 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 6 of 56 slave nodes in contact (18 project onto master, 0 forced by Minimum Active Set); min signed gap =  -7.475E-04
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.20165679     0.15850876E-02 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 8/20:   4.000E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 4 sliding.
+NTSContactSolver3D: Pair 1: 4 of 56 slave nodes in contact (18 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.111E-04
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.25085886     0.21746022     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (19 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.250E-04
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.17104160     0.37837012     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -3.333E+02
+WARNING:: CRS_AddToMatrixElement: Row: 127 Col: 544
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 3 of 56 slave nodes in contact (19 project onto master, 0 forced by Minimum Active Set); min signed gap =  -8.493E-05
+NTSContactSolver3D: Matrix structure grew from 66021 to 66039 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.27230352     0.45680855     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 7 sliding.
+NTSContactSolver3D: Pair 1: 7 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.825E-04
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.15889906     0.52599154     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 3 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -6.971E-05
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.25499911     0.46436563     ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 9/20:   4.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 8 sliding.
+NTSContactSolver3D: Pair 1: 9 of 56 slave nodes in contact (25 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.778E-04
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.16416253     0.43342028     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 6 sliding.
+NTSContactSolver3D: Pair 1: 6 of 56 slave nodes in contact (26 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.333E-04
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.23691352     0.36277904     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -3.630E+01
+WARNING:: CRS_AddToMatrixElement: Row: 379 Col: 1384
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 3 nodes sticking, 11 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.027E-04
+NTSContactSolver3D: Matrix structure grew from 66039 to 66042 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.23689143     0.93248808E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 14 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -3.963E-05
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.23600530     0.37476781E-02 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 13 nodes sticking, 6 sliding.
+NTSContactSolver3D: Pair 1: 19 of 56 slave nodes in contact (19 project onto master, 0 forced by Minimum Active Set); min signed gap =  -6.842E-04
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.23605391     0.20595772E-03 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 10/20:   5.000E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 7 sliding.
+NTSContactSolver3D: Pair 1: 7 of 56 slave nodes in contact (19 project onto master, 0 forced by Minimum Active Set); min signed gap =  -4.581E-04
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.60849417     0.88198710     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -9.559E+04
+WARNING:: CRS_AddToMatrixElement: Row: 343 Col: 1354
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 8 sliding.
+NTSContactSolver3D: Pair 1: 9 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.147E-04
+NTSContactSolver3D: Matrix structure grew from 66042 to 66435 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.60822998     0.43425502E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 4 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.314E-04
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.60798394     0.40460301E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 4 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -9.681E-05
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.60772973     0.41820536E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 4 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -8.793E-05
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.60747310     0.42236434E-03 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 11/20:   5.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 4 sliding.
+NTSContactSolver3D: Pair 1: 4 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -8.721E-05
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.37005442     0.48575346     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.777E+04
+WARNING:: CRS_AddToMatrixElement: Row: 199 Col: 832
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 7 sliding.
+NTSContactSolver3D: Pair 1: 7 of 56 slave nodes in contact (27 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.671E-04
+NTSContactSolver3D: Matrix structure grew from 66435 to 66468 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.44318676     0.17985402     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -5.788E+04
+WARNING:: CRS_AddToMatrixElement: Row: 361 Col: 1369
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 13 sliding.
+NTSContactSolver3D: Pair 1: 13 of 56 slave nodes in contact (28 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.951E-05
+NTSContactSolver3D: Matrix structure grew from 66468 to 66615 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.44104805     0.48374273E-02 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -5.720E+04
+WARNING:: CRS_AddToMatrixElement: Row: 145 Col: 664
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.858E-05
+NTSContactSolver3D: Matrix structure grew from 66615 to 66684 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.38209790     0.14323135     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.111E-05
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.37392071     0.21632238E-01 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 12/20:   6.000E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.805E+04
+WARNING:: CRS_AddToMatrixElement: Row: 364 Col: 1381
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.619E-04
+NTSContactSolver3D: Matrix structure grew from 66684 to 66852 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.10814067      1.1026813     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -6.973E-05
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.25493535     0.80861680     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 15 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 20 of 56 slave nodes in contact (20 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.716E-04
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.25504476     0.42907488E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 3 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 8 of 56 slave nodes in contact (20 project onto master, 0 forced by Minimum Active Set); min signed gap =  -3.798E-04
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.25534131     0.11620316E-02 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 2 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (20 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.267E-04
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.25542693     0.33528804E-03 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 13/20:   6.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 4 sliding.
+NTSContactSolver3D: Pair 1: 4 of 56 slave nodes in contact (20 project onto master, 0 forced by Minimum Active Set); min signed gap =  -9.373E-05
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.41290851     0.47126509     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 9 sliding.
+NTSContactSolver3D: Pair 1: 9 of 56 slave nodes in contact (24 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.232E-04
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.37621794     0.92990357E-01 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (24 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.333E-04
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.43135876     0.13655872     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 11 sliding.
+NTSContactSolver3D: Pair 1: 11 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.752E-04
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.53025912     0.20569576     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.962E+04
+WARNING:: CRS_AddToMatrixElement: Row: 217 Col: 916
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -4.837E-05
+NTSContactSolver3D: Matrix structure grew from 66852 to 66975 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.36400694     0.37181816     ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 14/20:   7.000E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.807E-05
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.54974285     0.40653561     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -4.222E+03
+WARNING:: CRS_AddToMatrixElement: Row: 361 Col: 1372
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.553E-05
+NTSContactSolver3D: Matrix structure grew from 66975 to 67083 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.32998095     0.49961567     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 18 sliding.
+NTSContactSolver3D: Pair 1: 19 of 56 slave nodes in contact (19 project onto master, 0 forced by Minimum Active Set); min signed gap =  -7.844E-04
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.33001952     0.11688187E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 7 sliding.
+NTSContactSolver3D: Pair 1: 7 of 56 slave nodes in contact (19 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.254E-04
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.30907578     0.65541839E-01 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 8 sliding.
+NTSContactSolver3D: Pair 1: 8 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.622E-04
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.43277358     0.33348493     ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 15/20:   7.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.017E+04
+WARNING:: CRS_AddToMatrixElement: Row: 292 Col: 1168
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.374E-04
+NTSContactSolver3D: Matrix structure grew from 67083 to 67119 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.35260422     0.20415488     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 8 sliding.
+NTSContactSolver3D: Pair 1: 8 of 56 slave nodes in contact (25 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.879E-04
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.25905463     0.30588813     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (25 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.215E-04
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.48900569     0.61479283     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -4.426E+04
+WARNING:: CRS_AddToMatrixElement: Row: 346 Col: 1360
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 2 nodes sticking, 13 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.495E-04
+NTSContactSolver3D: Matrix structure grew from 67119 to 67371 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.48880567     0.40912237E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 14 sliding.
+NTSContactSolver3D: Pair 1: 14 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.152E-05
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.33047821     0.38650208     ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 16/20:   8.000E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 29 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.556E-04
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.33099328     0.15573539E-02 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -6.645E-05
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.64165471     0.63879520     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -4.393E+04
+WARNING:: CRS_AddToMatrixElement: Row: 364 Col: 1384
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 15 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 20 of 56 slave nodes in contact (20 project onto master, 0 forced by Minimum Active Set); min signed gap =  -6.714E-04
+NTSContactSolver3D: Matrix structure grew from 67371 to 67698 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.64155796     0.15079742E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 3 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 8 of 56 slave nodes in contact (20 project onto master, 0 forced by Minimum Active Set); min signed gap =  -4.463E-04
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.64121444     0.53558941E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 2 nodes sticking, 3 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (20 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.507E-04
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.64105864     0.24300303E-03 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 17/20:   8.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (20 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.146E-04
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.53416284     0.18191601     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 7 sliding.
+NTSContactSolver3D: Pair 1: 7 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.666E-04
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.60700709     0.12766591     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -2.848E+04
+WARNING:: CRS_AddToMatrixElement: Row: 256 Col: 1048
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 5 sliding.
+NTSContactSolver3D: Pair 1: 5 of 56 slave nodes in contact (22 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.242E-04
+NTSContactSolver3D: Matrix structure grew from 67698 to 67734 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.55516014     0.89224598E-01 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -6.598E+03
+WARNING:: CRS_AddToMatrixElement: Row: 202 Col: 880
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 11 sliding.
+NTSContactSolver3D: Pair 1: 11 of 56 slave nodes in contact (27 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.188E-04
+NTSContactSolver3D: Matrix structure grew from 67734 to 67770 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.48905954     0.12660287     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 8 sliding.
+NTSContactSolver3D: Pair 1: 8 of 56 slave nodes in contact (28 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.185E-04
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.47107332     0.37466109E-01 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 18/20:   9.000E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 14 nodes sticking, 8 sliding.
+NTSContactSolver3D: Pair 1: 22 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.462E-04
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.47109598     0.48095803E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 15 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.467E-05
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.47110408     0.17212072E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 15 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.416E-05
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.47111165     0.16058781E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 15 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.415E-05
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.47111921     0.16050413E-04 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 15 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.413E-05
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.47112677     0.16042433E-04 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 19/20:   9.500E-01
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 30 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.411E-05
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.51605572     0.91024605E-01 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -6.232E-05
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.12251528      1.2325660     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.221E-05
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.73868531      1.4309559     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+WARNING:: CRS_AddToMatrixElement: Nonexistent col index for matrix entry:  -1.911E+04
+WARNING:: CRS_AddToMatrixElement: Row: 325 Col: 1354
+WARNING:: CRS_AddToMatrixElement: Number of Matrix rows:1386
+WARNING:: CRS_AddToMatrixElement: Converting CRS to list
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.953E-05
+NTSContactSolver3D: Matrix structure grew from 67770 to 67947 entries; remapping mass/damping/bulk arrays.
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.44716786     0.49165858     ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 14 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.112E-05
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.44757549     0.91116460E-03 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: 
+MAIN: -------------------------------------
+MAIN: Time: 20/20:   1.000E+00
+MAIN: -------------------------------------
+MAIN: 
+ElasticSolver: ----------------------------------
+ElasticSolver: Starting Elasticity Solver
+ElasticSolver: Using pressure stabilisation instead of bubbles
+WARNING:: ElasticSolver: "Pressure Stabilization" has nothing to stabilise without "Incompressible"
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 1
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 29 sliding.
+NTSContactSolver3D: Pair 1: 30 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -5.511E-05
+ComputeChange: NS (ITER=1) (NRM,RELC): ( 0.44785118     0.61578107E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 2
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -4.909E-05
+ComputeChange: NS (ITER=2) (NRM,RELC): ( 0.45577103     0.17529115E-01 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 3
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 0 nodes sticking, 15 sliding.
+NTSContactSolver3D: Pair 1: 15 of 56 slave nodes in contact (30 project onto master, 0 forced by Minimum Active Set); min signed gap =  -2.265E-05
+ComputeChange: NS (ITER=3) (NRM,RELC): ( 0.46489899     0.19828944E-01 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 4
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 31 sliding.
+NTSContactSolver3D: Pair 1: 32 of 56 slave nodes in contact (32 project onto master, 0 forced by Minimum Active Set); min signed gap =  -3.683E-05
+ComputeChange: NS (ITER=4) (NRM,RELC): ( 0.46483704     0.13327001E-03 ) :: linear elasticity
+ElasticSolver: -------------------------------------
+ElasticSolver: ELASTICITY ITERATION 5
+ElasticSolver: -------------------------------------
+NTSContactSolver3D: Pair 1 friction: 1 nodes sticking, 31 sliding.
+NTSContactSolver3D: Pair 1: 32 of 56 slave nodes in contact (32 project onto master, 0 forced by Minimum Active Set); min signed gap =  -1.563E-05
+ComputeChange: NS (ITER=5) (NRM,RELC): ( 0.46492058     0.17970578E-03 ) :: linear elasticity
+ElasticSolver: Computing postprocessing fields
+NodalProjectorSolve: Stress component 11
+NodalProjectorSolve: Stress component 22
+NodalProjectorSolve: Stress component 33
+NodalProjectorSolve: Stress component 12
+NodalProjectorSolve: Stress component 23
+NodalProjectorSolve: Stress component 13
+ElasticSolver: Displacing the mesh with computed displacement field
+ElasticSolver: All done
+ElasticSolver: ------------------------------------------
+ResultOutputSolver: -------------------------------------
+ResultOutputSolver: Saving in unstructured VTK XML (.vtu) format
+ResultOutputSolver: -------------------------------------
+MAIN: *** Elmer Solver: ALL DONE ***
+MAIN: The end
+SOLVER TOTAL TIME(CPU,REAL):         6.37        1.15
+ELMER SOLVER FINISHED AT: 2026/12/23 05:39:37

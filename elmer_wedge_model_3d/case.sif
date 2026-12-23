@@ -1,0 +1,116 @@
+Header
+  CHECK KEYWORDS Warn
+  Mesh DB "." "mesh"
+  Include Path ""
+  Results Directory "res"
+End
+
+Simulation
+  Max Output Level = 5
+  Coordinate System = Cartesian 3D
+  Coordinate Mapping(3) = 1 2 3
+  Simulation Type = Scanning   ! quasi-static, no inertia
+  
+  Steady State Max Iterations = 1
+  Output Intervals(1) = 1 
+  Timestep Intervals(1) = 20
+  Timestep Sizes(1)     = .05
+  post file = "wedges.vtu"
+End
+
+Constants
+  Gravity(4) = 0 -1 0 0.0
+End
+
+Body 1
+  Name = "WEDGE"
+  Equation = 1
+  Material = 1
+  Body Force = 1
+End
+
+Body 2
+  Name = "TARGET"
+  Equation = 1
+  Material = 1
+End
+
+Solver 1
+  Equation = Linear elasticity
+    Assembly Solvers(1) = 2
+  Procedure = "ContactSolver3D" "ElasticSolver"
+  Variable = -dofs 3 Displacement
+  Exec Solver = Always
+  Stabilize = True
+  Optimize Bandwidth = True
+  Linear System Solver = Direct
+  Linear System Direct Method = mumps
+  Nonlinear System Convergence Tolerance = 1.0e-5
+  Nonlinear System Max Iterations = 5
+  Calculate Stresses = True
+  Calculate Principal = True
+  Number of Contact Pairs = Integer 1
+
+  Slave Boundary 1 = Integer 2
+  Master Boundary 1 = Integer 1
+  Penalty Stiffness 1 = Real 1.E7
+  Flip Master Normal 1 = Logical False
+  Minimum Active Set = Integer 1
+  Friction Coefficient 1 = Real 0.1
+Tangential Penalty Stiffness 1 = Real 1.0E6
+End
+
+Solver 2
+  Equation = "Assemble Springs"
+  Exec Solver = Never
+  Procedure = "SpringAssembly" "SpringAssembler"
+  Displacement Variable Name = "Displacement"
+End
+
+
+Equation 1
+  Name = "Elasticity"
+  Active Solvers(2) = 1 2
+End
+
+Material 1
+  Name = "STEEL"
+  Youngs modulus = 2.06e11
+  Poisson ratio = 0.3
+  Density = 122.32
+End
+
+Body Force 1
+  Name = "Gravity_Wedge"
+  Stress Bodyforce 2 = Variable Time; Real MATC "-122.32*tx"
+End
+
+Boundary Condition 1
+  Name = "NLEFT"
+  Target Boundaries(1) = 3
+  Force 1 = Variable Time; REal MATC "500.0 * tx"
+Displacement 3 = 0.0
+End
+
+! Boundary 4: Fixed outer edges of TARGET
+! Note: Original Abaqus *BOUNDARY fixed ALL nodes in NTARGET (Body 2).
+! If you want Body 2 completely fixed, add Displacement 1 = 0, Displacement 2 = 0 to Body 2 or BC 2 & 4.
+Boundary Condition 2
+  Name = "TARGET_FIXED"
+  Target Boundaries(1) = 4
+  Displacement 1 = 0.0
+  Displacement 2 = 0.0
+  Displacement 3 = 0.0
+End
+
+! Grounded x-springs on the wedge left edge, total K = 882 N/m (mu = 0.1)
+! (mu = 0: total 1194;  mu = 0.2: total 563.9)
+Boundary Condition 3
+  Target Nodes(4) = 1 127 232 358
+  Spring 1 = Real 36.75
+End
+
+Boundary Condition 4
+  Target Nodes(10) = 22 43 64 85 106 253 274 295 316 337 
+  Spring 1 = Real 73.5
+End
